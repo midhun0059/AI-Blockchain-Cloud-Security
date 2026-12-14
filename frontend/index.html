@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AI &amp; Blockchain-Enabled Adaptive Security Framework for Secure Cloud Applications" />
+    <meta name="application-name" content="AI &amp; Blockchain-Enabled Adaptive Security Framework for Secure Cloud Applications" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>AI &amp; Blockchain-Enabled Adaptive Security Framework for Secure Cloud Applications</title>
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem('securex_theme_preference') || 'light';
+          var isDark =
+            pref === 'dark' ||
+            (pref === 'system' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) document.documentElement.classList.add('dark');
+          else document.documentElement.classList.remove('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased selection:bg-blue-100 selection:text-blue-900 dark:selection:bg-blue-500/30 dark:selection:text-blue-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
